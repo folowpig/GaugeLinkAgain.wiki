@@ -1,4 +1,4 @@
-# Welcome to the GaugeLink wiki!
+# Welcome to GaugeLink, a semi-automatic transmission simulator.
 
 **Team:** WeAreLost
 
@@ -23,8 +23,8 @@ with manual transmission.
 
 ![Racing lights](https://raw.githubusercontent.com/folowpig/GaugeLinkAgain/0c04d13be5e56f39633a6c44480309079d8f835a/Racing.JPG)
 
-  Welcome to GaugeLink, a semi-automatic transmission simulator.  This program is designed to help individuals
-  understand the basics of driving a manual transimission car, or a car with a manual shifting option.  For
+  This program is designed to help individuals understand the basics of driving 
+  a manual transimission car, or a car with a manual shifting option.  For
   simplicity of learning, a clutch is not offered in this program.
 
   You will operate an accelerator ('shift' key) and two other buttons to shift up ('a' key) or shift down ('z' key)
