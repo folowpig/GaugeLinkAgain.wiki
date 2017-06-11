@@ -21,6 +21,8 @@ with manual transmission.
 
 ![Gauge Link Layout](https://raw.githubusercontent.com/folowpig/GaugeLinkAgain/b42f55f75c3df4b6e0f83bb861431e3ec2202318/Gauge1.jpg)
 
+![Racing lights](https://raw.githubusercontent.com/folowpig/GaugeLinkAgain/0c04d13be5e56f39633a6c44480309079d8f835a/Racing.JPG)
+
   Welcome to GaugeLink, a semi-automatic transmission simulator.  This program is designed to help individuals
   understand the basics of driving a manual transimission car, or a car with a manual shifting option.  For
   simplicity of learning, a clutch is not offered in this program.
