@@ -1,6 +1,6 @@
 # Welcome to the GaugeLink wiki!
 
-**Team: **WeAreLost
+**Team:** WeAreLost
 
 **Members:** Joseph Andaya, Nathaniel Chin, Edward Kim, Jared Weiler, Jonathan Wummer
 
