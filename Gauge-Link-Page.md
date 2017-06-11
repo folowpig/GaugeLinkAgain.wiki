@@ -1,6 +1,7 @@
 Welcome to the GaugeLink wiki!
 
 Team: WeAreLost
+
 Members: Joseph Andaya, Nathaniel Chin, Edward Kim, Jared Weiler, Jonathan Wummer
 
 The project was developed using Scrum development method and Unit testing using JUnit. 
