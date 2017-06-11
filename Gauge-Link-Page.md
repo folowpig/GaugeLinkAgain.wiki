@@ -35,7 +35,7 @@ If this is your first time manually shifting gears on a vehicle, here are some g
     - Imagine riding a small BMX bicycle: it is very easy to pedal and get up to speed, 
      but you may only achieve 10-13 mph.
 
-    - If you are starting from a stop sign or red light, you should use first gear, 
+    - If you are starting from a stop sign or red light, you should use first gear
      and shift up as you build speed
         
     - Higher gears accelerate slowly, but can achieve very high speeds.  
