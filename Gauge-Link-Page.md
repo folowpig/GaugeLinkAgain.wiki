@@ -18,4 +18,4 @@ with GUI features and libraries in Java.
 with manual transmission.
 
 **Overview**
-![Gauge Link main layout](https://www.dropbox.com/s/uifdwtb9vw823qp/Gauge1.jpg?dl=0)
+![Gauge Link main layout](C:\Users\user\Dropbox\Personal Website\images\Gauge1.jpg)
