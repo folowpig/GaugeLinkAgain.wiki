@@ -21,14 +21,14 @@ with manual transmission.
 
 ![Gauge Link Layout](https://raw.githubusercontent.com/folowpig/GaugeLinkAgain/b42f55f75c3df4b6e0f83bb861431e3ec2202318/Gauge1.jpg)
 
-Welcome to GaugeLink, a semi-automatic transmission simulator.  This program is designed to help individuals
-understand the basics of driving a manual transimission car, or a car with a manual shifting option.  For
-simplicity of learning, a clutch is not offered in this program.
+  Welcome to GaugeLink, a semi-automatic transmission simulator.  This program is designed to help individuals
+  understand the basics of driving a manual transimission car, or a car with a manual shifting option.  For
+  simplicity of learning, a clutch is not offered in this program.
 
-You will operate an accelerator ('shift' key) and two other buttons to shift up ('a' key) or shift down ('z' key)
-through the gears of the transmission.  There will also be a series of gauges to inform you of how your car is running.
+  You will operate an accelerator ('shift' key) and two other buttons to shift up ('a' key) or shift down ('z' key)
+  through the gears of the transmission.  There will also be a series of gauges to inform you of how your car is running.
 
-If this is your first time manually shifting gears on a vehicle, here are some gear/transmission basics.
+  If this is your first time manually shifting gears on a vehicle, here are some gear/transmission basics.
 
     - Lower gears provide easy, quick acceleration, but low top speed.  
 
