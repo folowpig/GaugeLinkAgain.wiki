@@ -39,14 +39,14 @@ If this is your first time manually shifting gears on a vehicle, here are some g
 
         - Imagine riding a large mountain bicycle or road bicycle: the higher gears make it very difficult to pedal or accelerate, but you can relatively easily cruise above 24 mph and keep up with cars in local streets.
 
-        - If you are holding a constant speed and not accelerating, you should use the highest gear that keeps your vehicle's RPM above 1800.
+    - If you are holding a constant speed and not accelerating, you should use the highest gear that keeps your vehicle's RPM above 1800.
 
-        - Most cars have usable power between 1800 - 3200 RPM.  
+    - Most cars have usable power between 1800 - 3200 RPM.  
 
-        - When you shift up gears, your RPM will drop with the same vehicle speed.  Try shifting up at the top of this range to keep RPM in between this range to maximize fuel economy.
+    - When you shift up gears, your RPM will drop with the same vehicle speed.  Try shifting up at the top of this range to keep RPM in between this range to maximize fuel economy.
 
-        - When you shift down, your RPM will increase with the same vehicle speed.  Try shifting down at the bottom of this range to avoid over-revving your engine.
+    - When you shift down, your RPM will increase with the same vehicle speed.  Try shifting down at the bottom of this range to avoid over-revving your engine.
 
-        - If you want to maximize performance, use the RPM range of 4000 to the rev limit (9000 in this case, varies by car).  However, this will burn more fuel, and revving over the limit can destroy your engine.
+    - If you want to maximize performance, use the RPM range of 4000 to the rev limit (9000 in this case, varies by car).  However, this will burn more fuel, and revving over the limit can destroy your engine.
 
        Click next to proceed, and start your car when you are ready.  Happy shifting!
