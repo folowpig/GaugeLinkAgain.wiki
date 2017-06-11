@@ -29,9 +29,10 @@ You will operate an accelerator ('shift' key) and two other buttons to shift up 
 through the gears of the transmission.  There will also be a series of gauges to inform you of how your car is running.
 
 If this is your first time manually shifting gears on a vehicle, here are some gear/transmission basics.
-        - Lower gears provide easy, quick acceleration, but low top speed.  
 
-        - Imagine riding a small BMX bicycle: it is very easy to pedal and get up to speed, but you may only achieve 10-13 mph.
+    - Lower gears provide easy, quick acceleration, but low top speed.  
+
+    - Imagine riding a small BMX bicycle: it is very easy to pedal and get up to speed, but you may only achieve 10-13 mph.
 
     - If you are starting from a stop sign or red light, you should use first gear, and shift up as you build speed
         
