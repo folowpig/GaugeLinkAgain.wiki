@@ -16,3 +16,6 @@ prepared for our academic and professional career.
 with GUI features and libraries in Java.
 - We wanted to develop an engaging product that has value to those familiar and unfamiliar 
 with manual transmission.
+
+**Overview**
+![Gauge Link main layout](https://www.dropbox.com/s/uifdwtb9vw823qp/Gauge1.jpg?dl=0)
